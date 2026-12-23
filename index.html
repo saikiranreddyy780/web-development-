@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MN Tech Indian Solutions | Technology & Innovation</title>
+
+    <meta name="description"
+        content="MN Tech Indian Solutions provides hardware development, software development, robotics, drones, IoT and innovative technology solutions.">
+
+    <style>
+
+        /* GENERAL SETTINGS */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #ffffff;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        section {
+            scroll-margin-top: 85px;
+        }
+
+        /* NAVIGATION BAR */
+
+        header {
+            background: #102b46;
+            padding: 12px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: white;
+        }
+
+        .brand img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+            border-radius: 50%;
+        }
+
+        .brand h2 {
+            font-size: 19px;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38d6c5;
+        }
+
+        /* HOME SECTION */
+
+        .hero {
+            min-height: 550px;
+            background: linear-gradient(
+                120deg,
+                #102b46,
+                #087f8c
+            );
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 70px 20px;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            background: #38d6c5;
+            color: #102b46;
+            padding: 13px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero-btn:hover {
+            background: white;
+        }
+
+        /* COMMON SECTION TITLE */
+
+        .section-title {
+            text-align: center;
+            font-size: 35px;
+            color: #102b46;
+            margin-bottom: 15px;
+        }
+
+        .section-intro {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 40px;
+            color: #666;
+        }
+
+        /* ABOUT SECTION */
+
+        .about {
+            padding: 75px 10%;
+            text-align: center;
+        }
+
+        .about-text {
+            max-width: 850px;
+            margin: auto;
+            font-size: 17px;
+            color: #555;
+        }
+
+        /* SERVICES SECTION */
+
+        .services {
+            padding: 75px 8%;
+            background: #f4f8fc;
+        }
+
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px 22px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .service-icon {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            color: #087f8c;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: #666;
+        }
+
+        /* PROJECTS SECTION */
+
+        .projects-section {
+            padding: 75px 8%;
+            background: #ffffff;
+        }
+
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: #f8fafc;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .project-content {
+            padding: 22px;
+        }
+
+        .project-content h3 {
+            color: #102b46;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .project-content p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .project-content h4 {
+            color: #087f8c;
+            margin-bottom: 7px;
+        }
+
+        .project-btn {
+            display: inline-block;
+            background: #087f8c;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        .project-btn:hover {
+            background: #102b46;
+        }
+
+        /* FOUNDER SECTION */
+
+        .founder {
+            padding: 70px 10%;
+            background: #f4f8fc;
+            text-align: center;
+        }
+
+        .founder-card {
+            max-width: 550px;
+            margin: auto;
+            padding: 35px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .founder-card h3 {
+            color: #087f8c;
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact {
+            padding: 75px 8%;
+            background: white;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .contact-info {
+            padding: 25px;
+        }
+
+        .contact-info h3 {
+            color: #102b46;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            margin-bottom: 18px;
+            color: #555;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-info a {
+            color: #087f8c;
+            text-decoration: none;
+        }
+
+        /* ENQUIRY FORM */
+
+        .contact-form {
+            background: #f4f8fc;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .contact-form h3 {
+            color: #102b46;
+            margin-bottom: 20px;
+        }
+
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .contact-form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 13px;
+            background: #087f8c;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background: #102b46;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #102b46;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 900px) {
+
+            .services-container,
+            .projects-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+        }
+
+        @media (max-width: 650px) {
+
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 13px;
+            }
+
+            .brand h2 {
+                font-size: 17px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+
+            .services-container,
+            .projects-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="brand">
+
+            <img src="logo.png" alt="MN Tech Logo">
+
+            <h2>MN TECH INDIAN SOLUTIONS</h2>
+
+        </div>
+
+        <nav>
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About Us</a>
+
+            <a href="#services">Services</a>
+
+            <a href="#projects">Projects</a>
+
+            <a href="#founder">Founder</a>
+
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HOME -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>MN TECH INDIAN SOLUTIONS</h1>
+
+            <p>
+                Innovating Technology. Engineering the Future.
+            </p>
+
+            <p>
+                Hardware Development | Software Development |
+                Robotics | IoT | Smart Solutions
+            </p>
+
+            <a href="#services" class="hero-btn">
+                Explore Our Services
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT US -->
+
+    <section class="about" id="about">
+
+        <h2 class="section-title">About Our Company</h2>
+
+        <p class="about-text">
+
+            MN Tech Indian Solutions is an innovation-driven
+            technology initiative focused on developing
+            hardware, software and integrated technology solutions.
+
+            <br><br>
+
+            Our focus areas include robotics, agricultural drones,
+            web development, application development, IoT
+            solutions and intelligent automation.
+
+            <br><br>
+
+            We aim to transform ideas into practical technology
+            solutions through creativity, engineering and innovation.
+
+        </p>
+
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section class="services" id="services">
+
+        <h2 class="section-title">Our Services</h2>
+
+        <p class="section-intro">
+            We provide innovative technology solutions
+            to turn your ideas into reality.
+        </p>
+
+        <div class="services-container">
+
+            <div class="service-card">
+
+                <div class="service-icon">⚙️</div>
+
+                <h3>Hardware Development</h3>
+
+                <p>
+                    Electronic circuits, embedded systems,
+                    prototyping and hardware integration.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">💻</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Modern, responsive and professional
+                    websites for businesses and organizations.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">📱</div>
+
+                <h3>App Development</h3>
+
+                <p>
+                    Mobile application development and
+                    smart device control applications.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🚁</div>
+
+                <h3>Robotics & Drones</h3>
+
+                <p>
+                    Agricultural drones, robotics systems
+                    and automation-based projects.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🌐</div>
+
+                <h3>IoT Solutions</h3>
+
+                <p>
+                    Smart monitoring, connected devices
+                    and Internet of Things applications.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🔗</div>
+
+                <h3>Hardware + Software</h3>
+
+                <p>
+                    Integrated solutions combining
+                    electronic hardware and software systems.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section class="projects-section" id="projects">
+
+        <h2 class="section-title">Our Projects</h2>
+
+        <p class="section-intro">
+
+            Explore our innovative hardware and technology
+            projects developed by MN Tech Indian Solutions.
+
+        </p>
+
+        <div class="projects-container">
+
+
+            <!-- DRONE PROJECT -->
+
+            <div class="project-card">
+
+                <img src="drone.png"
+                     alt="AgriSentinel Agricultural Drone">
+
+                <div class="project-content">
+
+                    <h3>
+                        AgriSentinel – Smart Agricultural Drone
+                    </h3>
+
+                    <p>
+                        An intelligent agricultural drone designed
+                        for crop monitoring, GPS-based mapping
+                        and precision agricultural applications.
+                    </p>
+
+                    <h4>Technologies Used</h4>
+
+                    <p>
+                        Pixhawk, Raspberry Pi, GPS,
+                        Edge AI and Solar Power.
+                    </p>
+
+                    <a href="drone.png"
+                       target="_blank"
+                       class="project-btn">
+
+                        View Project
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEED SOWING ROBOT -->
+
+            <div class="project-card">
+
+                <img src="seedbot.png"
+                     alt="Automatic Seed Sowing Robot">
+
+                <div class="project-content">
+
+                    <h3>
+                        Automatic Seed Sowing Robot
+                    </h3>
+
+                    <p>
+                        A smart agricultural robot designed to
+                        automate seed sowing with mobile
+                        application control and soil monitoring.
+                    </p>
+
+                    <h4>Technologies Used</h4>
+
+                    <p>
+                        ESP32, Motor Drivers, Servo Motors,
+                        Sensors and Mobile App.
+                    </p>
+
+                    <a href="seedbot.png"
+                       target="_blank"
+                       class="project-btn">
+
+                        View Project
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- DISTANCE MEASUREMENT -->
+
+            <div class="project-card">
+
+                <img src="distance.png"
+                     alt="Distance Measurement System">
+
+                <div class="project-content">
+
+                    <h3>
+                        Distance Measurement System
+                    </h3>
+
+                    <p>
+                        An Arduino-based prototype that measures
+                        object distance using an ultrasonic sensor
+                        with servo scanning and alert features.
+                    </p>
+
+                    <h4>Technologies Used</h4>
+
+                    <p>
+                        Arduino UNO, HC-SR04 Ultrasonic Sensor,
+                        Servo Motor, Buzzer and Processing.
+                    </p>
+
+                    <a href="distance.png"
+                       target="_blank"
+                       class="project-btn">
+
+                        View Project
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOUNDER -->
+
+    <section class="founder" id="founder">
+
+        <h2 class="section-title">Meet Our Founder</h2>
+
+        <div class="founder-card">
+
+            <h3>Yeduguri Sai Kiran Reddy</h3>
+
+            <p>
+                Founder & CEO
+            </p>
+
+            <br>
+
+            <p>
+                Driving innovation through technology,
+                engineering and creative problem-solving.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Contact Us</h2>
+
+        <p class="section-intro">
+            Have an idea or project? Let's build something innovative together.
+        </p>
+
+        <div class="contact-container">
+
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="contact-info">
+
+                <h3>Get In Touch</h3>
+
+                <p>
+                    <strong>Company:</strong><br>
+                    MN Tech Indian Solutions
+                </p>
+
+                <p>
+                    <strong>Founder:</strong><br>
+                    Yeduguri Sai Kiran Reddy
+                </p>
+
+                <p>
+                    <strong>Mobile:</strong><br>
+
+                    <a href="tel:9391856497">
+                        9391856497
+                    </a>
+
+                </p>
+
+                <p>
+                    <strong>WhatsApp:</strong><br>
+
+                    <a href="https://wa.me/919391856497"
+                       target="_blank">
+
+                        Chat With Us
+
+                    </a>
+
+                </p>
+
+                <p>
+                    <strong>Email:</strong><br>
+
+                    <a href="mailto:saikiranreddy.y780@gmail.com">
+
+                        saikiranreddy.y780@gmail.com
+
+                    </a>
+
+                </p>
+
+                <p>
+                    <strong>Location:</strong><br>
+
+                    Saveetha School of Engineering,
+                    Thandalam, Chennai – 602105.
+
+                </p>
+
+            </div>
+
+
+            <!-- ENQUIRY FORM -->
+
+            <div class="contact-form">
+
+                <h3>Send Your Enquiry</h3>
+
+                <form id="enquiryForm">
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Your Name"
+                        required
+                    >
+
+                    <input
+                        type="tel"
+                        id="mobile"
+                        placeholder="Mobile Number"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Email Address"
+                        required
+                    >
+
+                    <select id="service" required>
+
+                        <option value="">
+                            Select Your Requirement
+                        </option>
+
+                        <option>Hardware Development</option>
+
+                        <option>Web Development</option>
+
+                        <option>App Development</option>
+
+                        <option>Robotics & Drones</option>
+
+                        <option>IoT Solutions</option>
+
+                        <option>Hardware + Software</option>
+
+                        <option>Other</option>
+
+                    </select>
+
+                    <textarea
+                        id="message"
+                        placeholder="Describe Your Project or Requirement"
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        Submit Enquiry Through WhatsApp
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 MN Tech Indian Solutions.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Innovating Technology. Engineering the Future.
+        </p>
+
+    </footer>
+
+
+    <!-- WHATSAPP FORM SCRIPT -->
+
+    <script>
+
+        document.getElementById("enquiryForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name =
+                document.getElementById("name").value.trim();
+
+            const mobile =
+                document.getElementById("mobile").value.trim();
+
+            const email =
+                document.getElementById("email").value.trim();
+
+            const service =
+                document.getElementById("service").value;
+
+            const message =
+                document.getElementById("message").value.trim();
+
+
+            const whatsappMessage =
+
+                "Hello MN Tech Indian Solutions!" +
+
+                "\n\nCustomer Enquiry Details:" +
+
+                "\nName: " + name +
+
+                "\nMobile: " + mobile +
+
+                "\nEmail: " + email +
+
+                "\nService: " + service +
+
+                "\nProject Details: " + message;
+
+
+            const whatsappURL =
+
+                "https://wa.me/919391856497?text=" +
+
+                encodeURIComponent(whatsappMessage);
+
+
+            window.open(whatsappURL, "_blank");
+
+        });
+
+    </script>
+
+</body>
+
+</html>
